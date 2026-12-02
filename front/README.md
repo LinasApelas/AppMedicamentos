@@ -4,6 +4,14 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 
 ## Get started
 
+### SyncMed no navegador
+
+Na pasta `front`, instale as dependências com `npm ci` e execute `npm run web`.
+
+Para consultar farmácias, crie `front/.env.local` a partir de `front/.env.geoapify.example` e preencha `EXPO_PUBLIC_GEOAPIFY_API_KEY` com a sua chave de cliente da Geoapify. Depois, reinicie o Expo. O Git ignora `.env.local`. Variáveis `EXPO_PUBLIC_` são visíveis no aplicativo, então use uma chave destinada a clientes com as restrições adequadas do provedor.
+
+Os testes Playwright e os comandos para abrir o relatório estão documentados em [e2e/README.md](e2e/README.md).
+
 1. Install dependencies
 
    ```bash
