@@ -24,6 +24,7 @@ function SessionRoutes() {
   if (restoring) return <View style={{ flex: 1, justifyContent: 'center' }}><ActivityIndicator size="large" /></View>;
   return <Stack screenOptions={{ headerShown: false }}>
     <Stack.Screen name="(tabs)" />
+    <Stack.Screen name="Assistente" options={{ headerShown: true, title: 'Assistente SyncMed', headerBackTitle: 'Voltar', headerBackButtonDisplayMode: 'default', headerTintColor: '#12323A', headerShadowVisible: false, headerStyle: { backgroundColor: '#ffffff' } }} />
     <Stack.Protected guard={!!user}>
       <Stack.Screen name="Perfil" options={{ headerShown: true, title: 'Meu perfil', headerBackTitle: 'Voltar', headerBackButtonDisplayMode: 'default', headerTintColor: '#12323A', headerShadowVisible: false, headerStyle: { backgroundColor: '#ffffff' } }} />
     </Stack.Protected>

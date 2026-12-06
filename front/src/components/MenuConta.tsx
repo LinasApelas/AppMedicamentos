@@ -26,8 +26,11 @@ export default function MenuConta() {
     <Modal transparent visible={visible} animationType="fade" onRequestClose={close} statusBarTranslucent>
       <View style={styles.overlay}>
         <Pressable style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel="Fechar menu" onPress={close} />
-        <View accessibilityViewIsModal style={[styles.menu, { top: Math.min(top, Math.max(16, height - 180)), width: Math.min(240, width - 32) }]}>
+        <View accessibilityViewIsModal style={[styles.menu, { top: Math.min(top, Math.max(16, height - 260)), width: Math.min(280, width - 32) }]}>
           <Text style={styles.heading}>{user ? 'Minha conta' : 'Neste aparelho'}</Text>
+          <Pressable accessibilityRole="button" style={styles.item} onPress={() => { close(); router.push('/Assistente'); }}>
+            <MaterialIcons name="chat-bubble-outline" size={24} color="#12323A" /><Text style={styles.label}>Assistente SyncMed</Text>
+          </Pressable>
           <Pressable accessibilityRole="button" style={styles.item} onPress={() => { close(); router.push(user ? '/Perfil' : '/login'); }}>
             <MaterialIcons name="person-outline" size={24} color="#12323A" /><Text style={styles.label}>{user ? 'Meu perfil' : 'Entrar ou criar conta'}</Text>
           </Pressable>
