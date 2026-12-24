@@ -12,3 +12,4 @@ node_modules
 *.py[cod]
 ai-agent/data/
 ai-agent/.coverage
+.neon
